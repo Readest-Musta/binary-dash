@@ -1,0 +1,4 @@
+bdash.hi
+*.tmp
+archive/
+__pycache__/
