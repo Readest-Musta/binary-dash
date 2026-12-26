@@ -9,7 +9,7 @@ It speaks the **raw Wayland binary wire protocol** (`wl_compositor`, `wl_shm`, `
 - **Source:** [`game.bits`](game.bits) (annotated 8-bit binary tokens with `# @at 0xXXXX` offset assertions)
 - **Packer:** [`pack.py`](pack.py) (enforces exact 8-bit tokens + read-only `# @at 0xXXXX` assertions, atomic write)
 - **Launcher:** [`run.sh`](run.sh) & [`binary-thief.desktop`](binary-thief.desktop) (double-clickable Wayland desktop shortcut!)
-- **Releases:** [`v1`](https://github.com/Readest-Musta/binary-dash/releases/tag/v1) · [`v2`](https://github.com/Readest-Musta/binary-dash/releases/tag/v2) · [`v3`](https://github.com/Readest-Musta/binary-dash/releases/tag/v3) · [`v4`](https://github.com/Readest-Musta/binary-dash/releases/tag/v4) · [`v5`](https://github.com/Readest-Musta/binary-dash/releases/tag/v5) · [`v6`](https://github.com/Readest-Musta/binary-dash/releases/tag/v6) · [`v7`](https://github.com/Readest-Musta/binary-dash/releases/tag/v7) · [`v8`](https://github.com/Readest-Musta/binary-dash/releases/tag/v8)
+- **Releases:** [`v1`](https://github.com/Readest-Musta/binary-dash/releases/tag/v1) · [`v2`](https://github.com/Readest-Musta/binary-dash/releases/tag/v2) · [`v3`](https://github.com/Readest-Musta/binary-dash/releases/tag/v3) · [`v4`](https://github.com/Readest-Musta/binary-dash/releases/tag/v4) · [`v5`](https://github.com/Readest-Musta/binary-dash/releases/tag/v5) · [`v6`](https://github.com/Readest-Musta/binary-dash/releases/tag/v6) · [`v7`](https://github.com/Readest-Musta/binary-dash/releases/tag/v7) · [`v8`](https://github.com/Readest-Musta/binary-dash/releases/tag/v8) · [`v8.1`](https://github.com/Readest-Musta/binary-dash/releases/tag/v8.1)
 
 ## Quick Start (Wayland)
 
