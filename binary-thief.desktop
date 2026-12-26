@@ -1,0 +1,11 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=Binary Thief
+GenericName=Stealth Arcade Game
+Comment=Standalone 32 KB pure-binary native Wayland 2D pixel-art stealth game
+Exec=/home/theechostar/Projects/binary-game/run.sh
+Path=/home/theechostar/Projects/binary-game
+Icon=applications-games
+Terminal=false
+Categories=Game;
